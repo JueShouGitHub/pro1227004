@@ -1,0 +1,6 @@
+release {
+            storeFile file('ulow.jks')
+            storePassword '123456'
+            keyAlias 'dsr'
+            keyPassword '123456'
+        }
